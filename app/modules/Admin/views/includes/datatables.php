@@ -1,0 +1,2 @@
+        <script src="<?= base_url('assets/admin/ace-master/js/jquery.dataTables.min.js') ?>"></script>
+        <script src="<?= base_url('assets/admin/ace-master/js/jquery.dataTables.bootstrap.min.js') ?>"></script>

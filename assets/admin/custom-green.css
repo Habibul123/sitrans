@@ -1,0 +1,98 @@
+/* ============================
+   FULL GREEN THEME OVERRIDE
+   ============================ */
+
+/* NAVBAR ATAS */
+.navbar,
+.navbar .navbar-inner {
+    background-color: #27ae60 !important;
+}
+
+/* MENU KANAN (ICON USER, NOTIF, DLL) */
+.ace-nav > li > a {
+    background-color: #1e8449 !important;
+}
+.ace-nav > li.open > a,
+.ace-nav > li > a:hover,
+.ace-nav > li > a:focus {
+    background-color: #145a32 !important;
+}
+
+/* SIDEBAR KIRI */
+.sidebar {
+    background-color: #1e8449 !important;
+}
+.sidebar .nav-list > li:before {
+    background-color: #27ae60 !important;
+}
+.nav-list > li:hover > a,
+.nav-list > li.open > a,
+.nav-list > li.active > a {
+    background-color: #27ae60 !important;
+    color: #fff !important;
+}
+
+/* SUBMENU */
+.nav-list .submenu > li > a:hover {
+    background-color: #27ae60 !important;
+    color: #fff !important;
+}
+.nav-list .submenu > li.active > a {
+    background-color: #1e8449 !important;
+    color: #fff !important;
+}
+
+/* BADGE / LABEL PRIMARY → HIJAU */
+.badge-primary,
+.label-primary {
+    background-color: #27ae60 !important;
+    border-color: #27ae60 !important;
+}
+
+/* TOMBOL PRIMARY → HIJAU */
+.btn-primary {
+    background-color: #27ae60 !important;
+    border-color: #1e8449 !important;
+}
+.btn-primary:hover {
+    background-color: #1e8449 !important;
+}
+
+/* PAGINATION ACTIVE */
+.pagination > li.active > a,
+.pagination > li.active > a:hover,
+.pagination > li.active > a:focus {
+    background-color: #27ae60 !important;
+    border-color: #27ae60 !important;
+}
+
+/* JUDUL HALAMAN */
+.page-header h1 {
+    color: #27ae60 !important;
+}
+
+/* ICON DI DASHBOARD / INFOBOX */
+.infobox .infobox-icon {
+    background-color: #27ae60 !important;
+    color: #fff !important;
+}
+
+/* PROGRESS BAR */
+.progress .bar,
+.progress-bar {
+    background-color: #27ae60 !important;
+}
+
+/* ANGKA DI DASHBOARD (JUMLAH ADMIN, SISWA, DLL) */
+.stat-number,
+.dashboard-number {
+    color: #27ae60 !important;
+}
+
+/* LINK */
+a {
+    color: #1e8449 !important;
+}
+a:hover {
+    color: #145a32 !important;
+}

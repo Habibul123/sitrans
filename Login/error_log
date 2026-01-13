@@ -1,0 +1,9 @@
+[18-Dec-2025 11:30:50 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.0". You are running 7.2.34. in /home/sitz2761/public_html/Login/wp-content/plugins/elementor/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/sitz2761/public_html/Login/wp-content/plugins/elementor/vendor/composer/autoload_real.php(25): require()
+#1 /home/sitz2761/public_html/Login/wp-content/plugins/elementor/vendor/autoload.php(22): ComposerAutoloaderInit436bafdc6f8e14a5746e69a01025f6d9::getLoader()
+#2 /home/sitz2761/public_html/Login/wp-content/plugins/elementor/elementor.php(52): require_once('/home/sitz2761/...')
+#3 /home/sitz2761/public_html/Login/wp-settings.php(560): include_once('/home/sitz2761/...')
+#4 /home/sitz2761/public_html/Login/wp-config.php(102): require_once('/home/sitz2761/...')
+#5 /home/sitz2761/public_html/Login/wp-load.php(50): require_once('/home/sitz2761/...')
+#6 /home/sitz2761/public_html/Login/wp-blog-header.php(13): require_once('/home/sitz2761/. in /home/sitz2761/public_html/Login/wp-content/plugins/elementor/vendor/composer/platform_check.php on line 22
